@@ -1,0 +1,34 @@
+{"question": "What time does the clinic close on a regular day?", "gold_passage": "p01", "gold_answer": "10 PM", "answerable": true}
+{"question": "Is it open on Fridays and when?", "gold_passage": "p01", "gold_answer": "2 PM", "answerable": true}
+{"question": "Can I cancel a visit the day before without paying?", "gold_passage": "p02", "gold_answer": "24 hours", "answerable": true}
+{"question": "What happens if I cancel late three times?", "gold_passage": "p02", "gold_answer": "200 EGP", "answerable": true}
+{"question": "Do you take Visa?", "gold_passage": "p03", "gold_answer": "Visa", "answerable": true}
+{"question": "Can I pay in parts for a big treatment?", "gold_passage": "p04", "gold_answer": "6 monthly installments", "answerable": true}
+{"question": "How long does whitening take and will my teeth hurt?", "gold_passage": "p05", "gold_answer": "60 minutes", "answerable": true}
+{"question": "How long do braces take?", "gold_passage": "p06", "gold_answer": "18 to 24 months", "answerable": true}
+{"question": "Who can get clear aligners?", "gold_passage": "p06", "gold_answer": "mild and moderate", "answerable": true}
+{"question": "How long before the crown goes on an implant?", "gold_passage": "p07", "gold_answer": "3 to 6 months", "answerable": true}
+{"question": "Should I stop smoking before implant surgery?", "gold_passage": "p07", "gold_answer": "two weeks", "answerable": true}
+{"question": "From what age do you treat kids?", "gold_passage": "p08", "gold_answer": "age 3", "answerable": true}
+{"question": "My face is swollen and I can barely swallow, what do I do?", "gold_passage": "p09", "gold_answer": "emergency room", "answerable": true}
+{"question": "How much is a panoramic xray?", "gold_passage": "p10", "gold_answer": "250 EGP", "answerable": true}
+{"question": "What does the first checkup cost?", "gold_passage": "p11", "gold_answer": "300 EGP", "answerable": true}
+{"question": "Is the exam fee refunded if I start treatment?", "gold_passage": "p11", "gold_answer": "deducted", "answerable": true}
+{"question": "How do you sterilize your tools?", "gold_passage": "p12", "gold_answer": "autoclave", "answerable": true}
+{"question": "Is there parking at the Fifth Settlement?", "gold_passage": "p13", "gold_answer": "paid street parking", "answerable": true}
+{"question": "Does the clinic accept my health insurance directly?", "gold_passage": "p14", "gold_answer": "does not work directly", "answerable": true}
+{"question": "How many visits for a root canal?", "gold_passage": "p15", "gold_answer": "one or two visits", "answerable": true}
+{"question": "How much do porcelain veneers cost?", "gold_passage": "p16", "gold_answer": "4500 EGP per tooth", "answerable": true}
+{"question": "How long is the warranty on implants?", "gold_passage": "p17", "gold_answer": "5 years", "answerable": true}
+{"question": "How often should I get my teeth scaled?", "gold_passage": "p18", "gold_answer": "every 6 months", "answerable": true}
+{"question": "How long do dentures take to make?", "gold_passage": "p21", "gold_answer": "3 to 4 visits", "answerable": true}
+{"question": "Is it safe to go to the dentist while pregnant?", "gold_passage": "p22", "gold_answer": "tell the dentist", "answerable": true}
+{"question": "Do you message me after treatment?", "gold_passage": "p23", "gold_answer": "next day", "answerable": true}
+{"question": "Does booking on WhatsApp confirm my appointment?", "gold_passage": "p24", "gold_answer": "team member calls you back", "answerable": true}
+{"question": "How long does wisdom tooth surgery take?", "gold_passage": "p20", "gold_answer": "30 to 60 minutes", "answerable": true}
+{"question": "Do you offer laser hair removal?", "gold_passage": null, "gold_answer": null, "answerable": false}
+{"question": "What is the price of a hair transplant?", "gold_passage": null, "gold_answer": null, "answerable": false}
+{"question": "Who is the head dentist and where did they study?", "gold_passage": null, "gold_answer": null, "answerable": false}
+{"question": "Do you have a branch in Alexandria?", "gold_passage": null, "gold_answer": null, "answerable": false}
+{"question": "Can I get an online video consultation on Zoom?", "gold_passage": null, "gold_answer": null, "answerable": false}
+{"question": "Do you sell electric toothbrushes?", "gold_passage": null, "gold_answer": null, "answerable": false}
