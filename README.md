@@ -2,7 +2,7 @@
 
 A small retrieval-augmented question answering pipeline in plain Python, with no dependencies, and an evaluation script that scores each stage separately: retrieve, answer, refuse. It builds on the ideas in [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) (BM25 plus recall@k and MRR) and adds a second retriever, fusion, answer generation with citations, and refusal.
 
-> **Synthetic and tiny.** 24 passages from an invented clinic ("Nile Dental") and 34 questions (28 answerable, 6 not in the passages), all written for this repo. No LLM is used or called. The default answerer is extractive: it copies sentences from the retrieved passages. Numbers below describe this toy set only, and with so few questions one miss moves a score by 3 to 7 points.
+> **Synthetic and tiny.** 24 passages from an invented clinic and 34 questions (28 answerable, 6 not in the passages), all written for this repo. No LLM is used or called. The default answerer is extractive: it copies sentences from the retrieved passages. Numbers below describe this toy set only, and with so few questions one miss moves a score by 3 to 7 points.
 
 ## What is in it
 
