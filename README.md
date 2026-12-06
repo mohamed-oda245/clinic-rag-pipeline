@@ -4,10 +4,10 @@ A question about a clinic's own policies goes in, and the passage the answer cam
 
 It builds on the ideas in [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) (BM25 plus recall@k and MRR) and adds a second retriever, fusion, answers with citations, and refusal.
 
-1. **Answers With the Passage** — every answer names the passage it was copied from, and the answerer can only copy sentences, so it cannot invent one.
-2. **Two Retrievers, Fused** — keyword and vector scoring rank separately and are then fused, so a question worded unlike the document still finds it.
-3. **Refuses Out of Scope** — a score threshold picked on a dev split, so a question the documents do not cover gets a refusal rather than the nearest paragraph.
-4. **Scored Stage by Stage** — retrieve, answer and refuse are measured separately, so a miss shows which stage missed.
+1. **Answers With the Passage** → every answer names the passage it was copied from, and the answerer can only copy sentences, so it cannot invent one.
+2. **Two Retrievers, Fused** → keyword and vector scoring rank separately and are then fused, so a question worded unlike the document still finds it.
+3. **Refuses Out of Scope** → a score threshold picked on a dev split, so a question the documents do not cover gets a refusal rather than the nearest paragraph.
+4. **Scored Stage by Stage** → retrieve, answer and refuse are measured separately, so a miss shows which stage missed.
 
 ## What the tests show
 
