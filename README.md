@@ -1,8 +1,19 @@
-# clinic-rag-pipeline
+# Clinic Document Answerer
 
-Answers a question from a clinic's own documents, cites the passage it took the answer from, and refuses when the documents do not say. Plain Python, no dependencies, no LLM, with an evaluation script that scores retrieve, answer and refuse separately.
+A question about a clinic's own policies goes in, and the passage the answer came from comes back with it. When the documents do not say, it says so instead of guessing.
 
 It builds on the ideas in [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) (BM25 plus recall@k and MRR) and adds a second retriever, fusion, answers with citations, and refusal.
+
+1. **Answers With the Passage** — every answer names the passage it was copied from, and the answerer can only copy sentences, so it cannot invent one.
+2. **Two Retrievers, Fused** — keyword and vector scoring rank separately and are then fused, so a question worded unlike the document still finds it.
+3. **Refuses Out of Scope** — a score threshold picked on a dev split, so a question the documents do not cover gets a refusal rather than the nearest paragraph.
+4. **Scored Stage by Stage** — retrieve, answer and refuse are measured separately, so a miss shows which stage missed.
+
+## What the tests show
+
+- **13 tests** with `python -m unittest discover -s tests`, including floors on recall@3 and MRR and a check that every answer sentence is copied verbatim from a cited passage.
+- **Hybrid retrieval: recall@1 0.929, recall@3 0.964, MRR 0.946** over 28 answerable questions. End to end on the test half: 13 of 14 answers contain the gold phrase, 9 of 14 cite only the gold passage, 0 wrong refusals, 1 of 3 correct refusals.
+- **The limits:** 24 invented passages, 34 invented questions, English only, and refusal is the weakest of the three stages.
 
 > **Synthetic and tiny.** 24 passages from an invented clinic and 34 questions (28 answerable, 6 not in the passages), all written for this repo. No LLM is used or called. The default answerer is extractive: it copies sentences from the retrieved passages. Numbers below describe this toy set only, and with so few questions one miss moves a score by 3 to 7 points.
 
@@ -20,9 +31,9 @@ Retrieval over the 28 answerable questions (nothing is tuned here):
 
 | Retriever | recall@1 | recall@3 | MRR |
 |---|---|---|---|
-| BM25 | 0.893 | 0.964 | 0.929 |
-| TF-IDF cosine | 0.857 | 0.964 | 0.911 |
-| Hybrid (RRF) | 0.893 | 0.964 | 0.929 |
+| BM25 | 0.929 | 0.964 | 0.946 |
+| TF-IDF cosine | 0.893 | 0.964 | 0.929 |
+| Hybrid (RRF) | 0.929 | 0.964 | 0.946 |
 
 End to end, hybrid retriever, extractive answerer. The even-indexed questions (17) were used to pick the refusal threshold (BM25 score 2.0). The other 17 are only scored:
 
