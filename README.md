@@ -1,5 +1,7 @@
 # Clinic Document Answerer
 
+[![tests](https://github.com/mohamed-oda245/clinic-rag-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamed-oda245/clinic-rag-pipeline/actions/workflows/tests.yml)
+
 A question about a clinic's own policies goes in, and the passage the answer came from comes back with it. When the documents do not say, it says so instead of guessing.
 
 It builds on the ideas in [rag-retrieval-baseline](https://github.com/mohamed-oda245/rag-retrieval-baseline) (BM25 plus recall@k and MRR) and adds a second retriever, fusion, answers with citations, and refusal.
