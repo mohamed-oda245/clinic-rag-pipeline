@@ -10,12 +10,16 @@ This pins every cell to the committed data. Nothing here is random, so the
 numbers are stable; if a retriever changes, this fails and the README has to be
 updated with the new table rather than going quietly stale.
 
-Run from the repository root:  python -m unittest discover -s tests -t tests
+Run from the repository root:  python -m unittest discover -s tests
 """
+import os
+import sys
 import unittest
 
-from ragpipe.evaluate import answer_metrics, retrieval_metrics, split_dev_test, tune_threshold
-from ragpipe.pipeline import (BM25, ExtractiveAnswerer, Hybrid, RagPipeline,
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+
+from ragpipe.evaluate import answer_metrics, retrieval_metrics, split_dev_test, tune_threshold  # noqa: E402
+from ragpipe.pipeline import (BM25, ExtractiveAnswerer, Hybrid, RagPipeline,  # noqa: E402
                               TfidfCosine, load_passages, load_questions)
 
 PASSAGES = load_passages("data/passages.jsonl")
